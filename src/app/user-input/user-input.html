@@ -1,0 +1,50 @@
+<form (ngSubmit)="onSubmit()">
+  <div class="input-group">
+    <p>
+      <label>Initial Investment</label>
+      <input
+        type="number"
+        step="0.01"
+        [(ngModel)]="enteredInitial"
+        name="initial"
+        #initial="ngModel"
+        (ngModelChange)="enteredInitial.set($event ?? 0)"
+      />
+    </p>
+    <p>
+      <label>Annual Investment</label>
+      <input
+        type="number"
+        step="0.01"
+        [(ngModel)]="enteredAnnual"
+        name="annual"
+        #annual="ngModel"
+        (ngModelChange)="enteredAnnual.set($event ?? 0)"
+      />
+    </p>
+  </div>
+  <div class="input-group">
+    <p>
+      <label>Expected Return</label>
+      <input
+        type="number"
+        step="0.01"
+        [(ngModel)]="enteredExpected"
+        name="expected"
+        #expected="ngModel"
+        (ngModelChange)="enteredExpected.set($event ?? 0)"
+      />
+    </p>
+    <p>
+      <label>Duration</label>
+      <input
+        type="number"
+        [(ngModel)]="enteredDuration"
+        name="duration"
+        #duration="ngModel"
+        (ngModelChange)="enteredDuration.set($event ?? 0)"
+      />
+    </p>
+  </div>
+  <p><button>Calculate</button></p>
+</form>

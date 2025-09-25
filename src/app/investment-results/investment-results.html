@@ -1,0 +1,22 @@
+<table>
+  <thead>
+    <tr>
+      <th>Year</th>
+      <th>Investment Value</th>
+      <th>Interest (Year)</th>
+      <th>Total Interest</th>
+      <th>Invested Capital</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (el of results(); track el.year){
+    <tr>
+      <td>{{ el.year }}</td>
+      <td>{{ el.valueEndOfYear | currency }}</td>
+      <td>{{ el.interest | currency }}</td>
+      <td>{{ el.totalInterest | currency }}</td>
+      <td>{{ el.totalAmountInvested | currency }}</td>
+    </tr>
+    }
+  </tbody>
+</table>
